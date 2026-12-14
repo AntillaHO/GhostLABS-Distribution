@@ -17,6 +17,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "Initial GhostLABS Portal release. Intuitive vocal compression, adjustable noise reduction, input and output gain controls, and animated NEON OVERDRIVE visuals."
+    },
+    {
+      "id": "masterlab-lite",
+      "name": "MasterLAB Lite",
+      "version": "1.0.0",
+      "description": "Shape your final sound with MasterLAB Lite. An intuitive all-in-one mastering toolkit featuring stereo width control, clipping, EQ, saturation and fine-tuning. Save and import custom presets within the signature GhostLABS Master Terminal interface.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/masterlab-lite.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/masterlab-lite-v1.0.0-3d4fdf34/masterlab-lite-v1.0.0-3d4fdf34.zip",
+      "sha256": "EBC634915169F72242779EBB4CACB9A38FD6569AFC40060CFBA47D75763AAA83",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "Initial GhostLABS Portal release. Includes stereo width control, clipper, EQ, saturation, fine-tuning and custom preset management."
     }
   ],
   "disabledPlugins": []
