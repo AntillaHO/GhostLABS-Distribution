@@ -29,6 +29,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "Initial GhostLABS Portal release. Includes stereo width control, clipper, EQ, saturation, fine-tuning and custom preset management."
+    },
+    {
+      "id": "sample-lab",
+      "name": "SAMPLE // LAB",
+      "version": "1.0.0",
+      "description": "From inspiration to creation. SAMPLE // LAB streamlines your sampling workflow with integrated audio downloads, WAV and MP3 support, automatic BPM and key detection, license information, audio previews and direct drag-and-drop into your DAW. Built for producers who want to stay in their creative flow.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/sample-lab.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/sample-lab-v1.0.0-221053bb/sample-lab-v1.0.0-221053bb.zip",
+      "sha256": "2340EB61F5E686A16E4B2C833B507817CE40323462778FF28688CFE4DD91DA50",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "Initial GhostLABS Portal release. Includes audio downloads, WAV and MP3 export, BPM and key analysis, license detection, waveform preview and direct drag-and-drop into FL Studio."
     }
   ],
   "disabledPlugins": []
