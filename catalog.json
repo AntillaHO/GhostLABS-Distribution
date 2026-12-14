@@ -41,6 +41,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "Initial GhostLABS Portal release. Includes audio downloads, WAV and MP3 export, BPM and key analysis, license detection, waveform preview and direct drag-and-drop into FL Studio."
+    },
+    {
+      "id": "align-lab-lite",
+      "name": "ALIGN // LAB LITE",
+      "version": "1.0.0",
+      "description": "Perfect your vocal layers with ALIGN // LAB LITE. Automatically synchronize your double vocals with your lead performance, adjust alignment tightness in real time, preview your results and export aligned WAV files. Spend less time editing and more time creating.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/align-lab-lite.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/align-lab-lite-v1.0.0-ec4e4971/align-lab-lite-v1.0.0-ec4e4971.zip",
+      "sha256": "AA3CAE4B8AFC47FE4174AABE2F0C6B835328116AF5387003FE2EDAAA1FACAEFF",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "Initial GhostLABS Portal release. Includes automatic vocal timing alignment, intelligent handling of different clip lengths, adjustable alignment tightness, drag-and-drop WAV import, audio preview and aligned WAV export."
     }
   ],
   "disabledPlugins": []
