@@ -5,5 +5,19 @@
     "downloadUrl": null,
     "sha256": null
   },
-  "plugins": []
+  "plugins": [
+    {
+      "id": "comp-lab",
+      "name": "COMP // LAB",
+      "version": "8.0.0",
+      "description": "Powerful vocal compression. Effortless control. COMP // LAB combines intuitive one-knob compression, input and output gain, and adjustable noise reduction in the signature GhostLABS NEON OVERDRIVE interface.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/comp-lab.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/comp-lab-v8.0.0-df15a942/comp-lab-v8.0.0-df15a942.zip",
+      "sha256": "9099DEF82759CF6FF51BFEA3884A5E50A9C79AF93E7226D732D76D8E976ED995",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "Initial GhostLABS Portal release. Intuitive vocal compression, adjustable noise reduction, input and output gain controls, and animated NEON OVERDRIVE visuals."
+    }
+  ],
+  "disabledPlugins": []
 }
