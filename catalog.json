@@ -77,6 +77,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "Changelog \u2013 v1.1\n- Verbesserter Stutter-Effekt mit ansteigender Lautst\u00E4rke.\n- Einstellbare Pitch-Verl\u00E4ufe von High oder Low Pitch zur Originaltonh\u00F6he.\n- BPM-synchronisierte Wiederholungen.\n- Integriertes Auto-Pan, EQ und Output-Steuerung.\n- RAW- und FX-Preview mit Loop-Funktion.\n- WAV-Export.\n- Animierte GhostLABS-Oberfl\u00E4che im eisblauen Neon-Design."
+    },
+    {
+      "id": "ghostlabs-sound-buddy",
+      "name": "SOUND BUDDY",
+      "version": "1.0",
+      "description": "**SOUND BUDDY \u2013 Your sound\u0027s best friend.**\n\nSOUND BUDDY ist dein pers\u00F6nlicher Vocal Finisher. Inspiriert vom legend\u00E4ren Sound des 1176 und LA-2A kombiniert das Plugin charaktervolle FET-Kompression, sanfte optische Kompression, Tape Saturation und moderne Klangveredelung.\n\nEin einziger Regler f\u00FCr warme, pr\u00E4sente und druckvolle Vocals. F\u00FCr maximale Kontrolle steht dir zus\u00E4tzlich ein umfangreicher Advanced-Modus zur Verf\u00FCgung.\n\nBegleitet wirst du von deinem eigenen animierten GhostLABS-Maskottchen, das auf deinen Sound reagiert.\n\nLess tweaking. More feeling.\n\n**Developed by GhostLABS.**",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/ghostlabs-sound-buddy.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/ghostlabs-sound-buddy-v1.0-3564c648/ghostlabs-sound-buddy-v1.0-3564c648.zip",
+      "sha256": "E22983A647AA22AD26BAA8FDA81C758C98C33E58AE8C69EC6A17A7862DB2038E",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "**SOUND BUDDY v1.0.0 \u2013 Hello, Buddy!**\n\n- One-Knob Vocal Finishing Engine\n- 1176-inspirierte FET-Kompression\n- LA-2A-inspirierte optische Kompression\n- Tape Saturation und Dynamic EQ\n- Air Exciter und Stereo Enhancement\n- Integriertes Soft Clipping\n- Level Matching und Oversampling\n- Advanced-Modus mit individuellen Effekteinstellungen\n- A/B-Vergleich und Preset-Management\n- Audio- und parameterreaktives Ghost-Maskottchen\n- Pastell-Lila und Rosa im einzigartigen GhostLABS-Design\n\n**Meet your new favorite studio companion.**"
     }
   ],
   "disabledPlugins": []
