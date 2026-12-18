@@ -7,18 +7,6 @@
   },
   "plugins": [
     {
-      "id": "comp-lab",
-      "name": "COMP // LAB",
-      "version": "8.0.0",
-      "description": "Powerful vocal compression. Effortless control. COMP // LAB combines intuitive one-knob compression, input and output gain, and adjustable noise reduction in the signature GhostLABS NEON OVERDRIVE interface.",
-      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/comp-lab.png",
-      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/comp-lab-v8.0.0-df15a942/comp-lab-v8.0.0-df15a942.zip",
-      "sha256": "9099DEF82759CF6FF51BFEA3884A5E50A9C79AF93E7226D732D76D8E976ED995",
-      "format": "VST3",
-      "platform": "windows-x64",
-      "changelog": "Initial GhostLABS Portal release. Intuitive vocal compression, adjustable noise reduction, input and output gain controls, and animated NEON OVERDRIVE visuals."
-    },
-    {
       "id": "masterlab-lite",
       "name": "MasterLAB Lite",
       "version": "1.0.0",
@@ -65,6 +53,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "**REV // LAB v3.0 \u2013 Reverse Reality Update**\n\n- Kompaktes, vertikales GhostLABS-Arcade-Design\n- Animierter Ghost-Mascot und schwebende Hintergrundpartikel\n- BPM-synchronisierte Reverse-Reverb-Swells\n- Integriertes Tremolo mit Rate- und Depth-Reglern\n- Auto Pan f\u00FCr dynamische Stereo-Effekte\n- Dynamische Farbanzeige entsprechend der Effektintensit\u00E4t\n- RAW/FX-Switch zum direkten Soundvergleich\n- Audio-Preview mit Play- und Stop-Funktion\n- Integrierter Loop-Modus\n- EQ- und Output-Einstellungen\n- WAV-Export und Drag \u0026 Drop in die DAW\n\n**Reverse your sound. Unleash your creativity.**"
+    },
+    {
+      "id": "comp-lab",
+      "name": "COMP // LAB",
+      "version": "9.0.0",
+      "description": "Powerful vocal compression. Effortless control. COMP // LAB combines intuitive one-knob compression, input and output gain, and adjustable noise reduction in the signature GhostLABS NEON OVERDRIVE interface.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/comp-lab.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/comp-lab-v9.0.0-c4b1d84f/comp-lab-v9.0.0-c4b1d84f.zip",
+      "sha256": "36579965E3D03E54C0AF0B0D1AD332A0DAAFFA3A29D647DC152CF200E2C7784B",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "\r\nv0.9.0 \u2013 LEVEL LOCK\r\nAuto Level Matching: Automatischer Lautst\u00E4rkeausgleich unabh\u00E4ngig von Compression und Noise Removal.\r\n\r\nUnabh\u00E4ngig regelbarer Output Gain.\r\n\r\nNeue Live-Anzeige der automatischen Gain-Kompensation.\r\n\r\nSanfte Pegelanpassung zur Vermeidung abrupter Lautst\u00E4rkespr\u00FCnge.\r\n\r\nKeine zus\u00E4tzliche Latenz.\r\n\r\nBestehender Peak-Limiter und NEON OVERDRIVE Design bleiben erhalten."
     }
   ],
   "disabledPlugins": []
