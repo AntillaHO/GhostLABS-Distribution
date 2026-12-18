@@ -65,6 +65,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "\r\nv0.9.0 \u2013 LEVEL LOCK\r\nAuto Level Matching: Automatischer Lautst\u00E4rkeausgleich unabh\u00E4ngig von Compression und Noise Removal.\r\n\r\nUnabh\u00E4ngig regelbarer Output Gain.\r\n\r\nNeue Live-Anzeige der automatischen Gain-Kompensation.\r\n\r\nSanfte Pegelanpassung zur Vermeidung abrupter Lautst\u00E4rkespr\u00FCnge.\r\n\r\nKeine zus\u00E4tzliche Latenz.\r\n\r\nBestehender Peak-Limiter und NEON OVERDRIVE Design bleiben erhalten."
+    },
+    {
+      "id": "stutter-lab",
+      "name": "STUTTER // LAB",
+      "version": "1.1",
+      "description": "STUTTER // LAB verwandelt deine Vocals in rhythmische, BPM-synchronisierte Stutter-Effekte. Erstelle dynamische Build-ups mit ansteigender Lautst\u00E4rke, individuellen Pitch-Verl\u00E4ufen, Glitch-Effekten und Auto-Pan. Perfekt f\u00FCr kreative Vocal-Transitions und moderne Vocal-Produktionen.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/stutter-lab.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/stutter-lab-v1.1-da08b929/stutter-lab-v1.1-da08b929.zip",
+      "sha256": "E9FB2B99878E5CDB28E6BECE6DBAC68D0999BE5874ADEB94A0EE56524926257A",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "Changelog \u2013 v1.1\n- Verbesserter Stutter-Effekt mit ansteigender Lautst\u00E4rke.\n- Einstellbare Pitch-Verl\u00E4ufe von High oder Low Pitch zur Originaltonh\u00F6he.\n- BPM-synchronisierte Wiederholungen.\n- Integriertes Auto-Pan, EQ und Output-Steuerung.\n- RAW- und FX-Preview mit Loop-Funktion.\n- WAV-Export.\n- Animierte GhostLABS-Oberfl\u00E4che im eisblauen Neon-Design."
     }
   ],
   "disabledPlugins": []
