@@ -56,7 +56,7 @@
     },
     {
       "id": "ghostlabs-rev-lab",
-      "name": "REV // LAB \u2013 Reverse Reverb Engine",
+      "name": "REV // LAB",
       "version": "3.0",
       "description": "REV // LAB verwandelt deine Vocals und Sounds in atmosph\u00E4rische Reverse-Reverb-Effekte und einzigartige Swells. Nimm dein Audiosignal direkt im Plugin auf und passe die Effektl\u00E4nge synchron zum BPM deines Projekts an.\n\nMit integriertem Tremolo, Auto Pan, EQ, Live-Preview, Loop-Funktion und direktem WAV-Export hast du die volle kreative Kontrolle \u00FCber deinen Sound.\n\nCreate tension. Break silence. Reverse reality.\n\nDeveloped by GhostLABS. \uD83D\uDC7B",
       "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/ghostlabs-rev-lab.png",
