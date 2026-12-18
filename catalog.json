@@ -53,6 +53,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "Initial GhostLABS Portal release. Includes automatic vocal timing alignment, intelligent handling of different clip lengths, adjustable alignment tightness, drag-and-drop WAV import, audio preview and aligned WAV export."
+    },
+    {
+      "id": "ghostlabs-rev-lab",
+      "name": "REV // LAB \u2013 Reverse Reverb Engine",
+      "version": "3.0",
+      "description": "REV // LAB verwandelt deine Vocals und Sounds in atmosph\u00E4rische Reverse-Reverb-Effekte und einzigartige Swells. Nimm dein Audiosignal direkt im Plugin auf und passe die Effektl\u00E4nge synchron zum BPM deines Projekts an.\n\nMit integriertem Tremolo, Auto Pan, EQ, Live-Preview, Loop-Funktion und direktem WAV-Export hast du die volle kreative Kontrolle \u00FCber deinen Sound.\n\nCreate tension. Break silence. Reverse reality.\n\nDeveloped by GhostLABS. \uD83D\uDC7B",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/ghostlabs-rev-lab.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/ghostlabs-rev-lab-v3.0-c82eabb6/ghostlabs-rev-lab-v3.0-c82eabb6.zip",
+      "sha256": "B28304D1003F32DBC4D1B7ED2E9567F0E5E5F5171102566831EED5BDBF462C3C",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "**REV // LAB v3.0 \u2013 Reverse Reality Update**\n\n- Kompaktes, vertikales GhostLABS-Arcade-Design\n- Animierter Ghost-Mascot und schwebende Hintergrundpartikel\n- BPM-synchronisierte Reverse-Reverb-Swells\n- Integriertes Tremolo mit Rate- und Depth-Reglern\n- Auto Pan f\u00FCr dynamische Stereo-Effekte\n- Dynamische Farbanzeige entsprechend der Effektintensit\u00E4t\n- RAW/FX-Switch zum direkten Soundvergleich\n- Audio-Preview mit Play- und Stop-Funktion\n- Integrierter Loop-Modus\n- EQ- und Output-Einstellungen\n- WAV-Export und Drag \u0026 Drop in die DAW\n\n**Reverse your sound. Unleash your creativity.**"
     }
   ],
   "disabledPlugins": []
