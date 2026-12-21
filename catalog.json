@@ -89,6 +89,18 @@
       "format": "VST3",
       "platform": "windows-x64",
       "changelog": "**SOUND BUDDY v1.0.0 \u2013 Hello, Buddy!**\n\n- One-Knob Vocal Finishing Engine\n- 1176-inspirierte FET-Kompression\n- LA-2A-inspirierte optische Kompression\n- Tape Saturation und Dynamic EQ\n- Air Exciter und Stereo Enhancement\n- Integriertes Soft Clipping\n- Level Matching und Oversampling\n- Advanced-Modus mit individuellen Effekteinstellungen\n- A/B-Vergleich und Preset-Management\n- Audio- und parameterreaktives Ghost-Maskottchen\n- Pastell-Lila und Rosa im einzigartigen GhostLABS-Design\n\n**Meet your new favorite studio companion.**"
+    },
+    {
+      "id": "vocal-lab",
+      "name": "VOCAL // LAB (BETA)",
+      "version": "0.7.0",
+      "description": "VOCAL // LAB ist eine All-in-One Vocal-Mixing-Suite mit artist-inspirierten Vocal-Chains und elf individuell einstellbaren Effektmodulen. Von automatischer Tonh\u00F6henkorrektur \u00FCber dynamische Klangbearbeitung bis hin zu Stereo-Imaging, Delay und Reverb \u2013 alles in einem Plugin.\n\nHinweis: Diese Version befindet sich aktuell in der \u00F6ffentlichen Beta. Klangalgorithmen werden kontinuierlich optimiert und weitere Artist-Chains folgen.",
+      "coverUrl": "https://raw.githubusercontent.com/AntillaHO/GhostLABS-Distribution/main/covers/vocal-lab.png",
+      "downloadUrl": "https://github.com/AntillaHO/GhostLABS-Distribution/releases/download/vocal-lab-v0.7.0-601a4ed5/vocal-lab-v0.7.0-601a4ed5.zip",
+      "sha256": "7CDFF2BDB48B507568390B38DBD7D0FEC8FB4969C50C041E086BCA52EB983904",
+      "format": "VST3",
+      "platform": "windows-x64",
+      "changelog": "v0.7.0 \u2013 STUDIO CHAIN BETA\n\n- Erste \u00F6ffentliche Beta-Version\n- ABSENT-inspirierte Vocal-Chain\n- Optimierte Hard-Tune-Engine\n- Clean-M/S und Stereoize\n- Frequenzselektive S\u00E4ttigung mit bis zu 48 dB Drive\n- Room-, Plate- und Hall-Reverb\n- 16-Band Expert-EQ\n- Adaptiver De-Esser mit Delta-Listen\n- Tempo-Sync-Delay mit Ducking\n- Animiertes GhostLABS-Interface mit CRT-Effekten"
     }
   ],
   "disabledPlugins": []
